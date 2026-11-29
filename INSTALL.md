@@ -1,4 +1,4 @@
-# Installing the Fire Woman Matoigumi English translation (v1.0)
+# Installing the Fire Woman Matoigumi English translation (v1.0.1)
 
 The download contains only the changes to the game's data track, not the game.
 You need your own disc image of **Fire Woman Matoigumi (Japan)**.
@@ -23,7 +23,7 @@ You need your own disc image of **Fire Woman Matoigumi (Japan)**.
 
 | File | What it is |
 |---|---|
-| `FireWomanMatoigumi-EN-v1.0-Track2.xdelta` | The patch for Track 2, the game data |
+| `FireWomanMatoigumi-EN-v1.0.1-Track2.xdelta` | The patch for Track 2, the game data |
 | `Fire Woman Matoigumi EN.cue` | Optional cue sheet, only for the side-by-side alternative below. Most people do not need it |
 | `README.txt` | The release notes |
 
@@ -35,7 +35,7 @@ Patch your Track 2 file with the `.xdelta`. Keep the file name, and open your us
 ### With Delta Patcher
 
 1. **Original file** = your `Fire Woman Matoigumi (Japan) (Track 2).bin`
-2. **XDelta patch** = `FireWomanMatoigumi-EN-v1.0-Track2.xdelta`
+2. **XDelta patch** = `FireWomanMatoigumi-EN-v1.0.1-Track2.xdelta`
 3. Tick **Backup original file** in the settings, then **Apply patch**.
 
 ### With the command line
@@ -44,14 +44,14 @@ xdelta3 writes a new file, so rename the original first:
 
 ```
 ren "Fire Woman Matoigumi (Japan) (Track 2).bin" "Track 2 original.bin"
-xdelta3 -d -s "Track 2 original.bin" FireWomanMatoigumi-EN-v1.0-Track2.xdelta "Fire Woman Matoigumi (Japan) (Track 2).bin"
+xdelta3 -d -s "Track 2 original.bin" FireWomanMatoigumi-EN-v1.0.1-Track2.xdelta "Fire Woman Matoigumi (Japan) (Track 2).bin"
 ```
 
 ### Check the result
 
 | File | Size after patching | SHA-1 after patching |
 |---|---|---|
-| Track 2 | 705,783,456 bytes | `d5d4b9fb8574888a5ec393c3eba9859e31e6bc19` |
+| Track 2 | 705,783,456 bytes | `0f88e8b62a068243a64b0fb581f8559a3866d35f` |
 
 The patched track is larger than the original because the subtitled ending movies are
 added at its end. Your `.cue` still works as it is.
@@ -68,6 +68,12 @@ the patched Track 2. If your files are named differently, edit the names in it.
 Start a new game and boot fresh. A save state made on the Japanese game keeps the old
 program and text in memory. A save made with the Japanese game stores names in
 Japanese letters, which the English game cannot show properly.
+
+## Updating from v1.0
+
+Patch your **original Japanese** Track 2 again with the v1.0.1 patch: it does not apply
+to a file already patched with v1.0. In-game saves made with v1.0 carry over; load them
+with Load Game. Do not load a save state made with v1.0, which keeps the old program.
 
 ## Tested on
 

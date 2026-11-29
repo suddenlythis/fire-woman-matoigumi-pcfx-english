@@ -1,15 +1,15 @@
-Fire Woman Matoigumi (PC-FX) - English translation v1.0 - SHA-1 checksums
+Fire Woman Matoigumi (PC-FX) - English translation v1.0.1 - SHA-1 checksums
 
 The release download
-d639998a037c228f7520578c45d47b4291054cd3  FireWomanMatoigumi-EN-v1.0.zip
+c258bdfc596edbdd87efd9f348a1953fb227dab3  FireWomanMatoigumi-EN-v1.0.1.zip
 
 Files inside the zip
-b32458efbde6e8a61c1b966daac152096fc10748  FireWomanMatoigumi-EN-v1.0-Track2.xdelta
+250ea0d8305e52c7b4bb61c2d0ed85216f130283  FireWomanMatoigumi-EN-v1.0.1-Track2.xdelta
 4b4224966636c44309cde35570d9da52cb0d913f  Fire Woman Matoigumi EN.cue
 
 Your disc image, Track 2 (the data track)
 153c8a5c3bfedf1432ca4d8911984acf86004917  before patching: Fire Woman Matoigumi (Japan), 594,573,840 bytes
-d5d4b9fb8574888a5ec393c3eba9859e31e6bc19  after patching with FireWomanMatoigumi-EN-v1.0-Track2.xdelta, 705,783,456 bytes
+0f88e8b62a068243a64b0fb581f8559a3866d35f  after patching with FireWomanMatoigumi-EN-v1.0.1-Track2.xdelta, 705,783,456 bytes
 
 Your disc image, Track 1 (audio, not changed), 11,687,088 bytes
 d843849a3879560e0f53a4c126b6a43c368ddc82  Fire Woman Matoigumi (Japan)

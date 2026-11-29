@@ -1,11 +1,17 @@
-# Fire Woman Matoigumi (PC-FX) English translation v1.0
+# Fire Woman Matoigumi (PC-FX) English translation v1.0.1
 
 An unofficial fan translation patch for **Fire Woman Matoigumi** (ファイアーウーマン纏組).
 It contains only the changes to the game's data track, not the game: you need your own
 disc image of **Fire Woman Matoigumi (Japan)**.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/fire-woman-matoigumi-pcfx-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/fire-woman-matoigumi-pcfx-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
+
+> **New in v1.0.1:** fixes a crash to the PC-FX BIOS screen after leaving the GPS. If you
+> have v1.0, patch your original Japanese Track 2 again with the v1.0.1 patch (it does not
+> apply to a v1.0-patched file). In-game saves made with v1.0 carry over: load them with
+> Load Game from the title screen. Do not use a save state made with v1.0: it keeps the old
+> program in memory, crash included.
 
 <p align="center">
   <img src="screenshots/01-title.png" width="240" alt="Title screen with the new English logo">
@@ -216,6 +222,8 @@ banner.
 - A save state made on the Japanese game keeps the old program and text in memory, so
   boot the game fresh after patching. A save made with the Japanese game stores names
   in Japanese letters, so start a new game.
+- In-game saves made with v1.0 carry over to v1.0.1: load them with Load Game. Save
+  states made with v1.0 keep the old program, so do not load those.
 - Tested on Mednafen 1.32.1 with the PC-FX BIOS. Not tested on other emulators or on
   real hardware.
 
@@ -223,6 +231,7 @@ banner.
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-11-29 | Fixed a crash to the PC-FX BIOS screen after leaving the GPS. Patch the original Japanese Track 2, not a v1.0-patched one |
 | v1.0 | 2026-11-29 | First release. Full script, menus, English name entry, subtitles for every voiced scene without text and for all 13 endings, the English opening, a new English logo, and every graphic with Japanese text redrawn in English |
 
 ---
