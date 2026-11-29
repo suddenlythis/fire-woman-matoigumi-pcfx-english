@@ -19,7 +19,7 @@ disc image of **Fire Woman Matoigumi (Japan)**.
 | Dialogue and narration | Done | The whole script: 9,195 lines of story, club, date, event and ending text |
 | Menus and system text | Done | Infirmary menu, status pages, moves, GPS, PC menu, save and load, settings and choices: 407 program strings |
 | Name entry | Done | An English letter grid replaces the kana grid. Names and nicknames of up to 10 letters |
-| Voiced scenes with no text | Done | Every voiced scene the original plays with no text on screen was transcribed, translated and subtitled: the narrator's opening, the narrations between scenes, the eavesdropping scenes, the holiday recaps and more |
+| Voiced scenes with no text | Done | Every voiced scene the original plays with no text on screen was translated and subtitled: the narrator's opening, the narrations between scenes, the eavesdropping scenes, the holiday recaps and more |
 | Ending movies | Done | All 13 ending movies are subtitled in English |
 | Opening movie | Done | The English opening of the later PlayStation version, converted to the PC-FX's video format, ending on the new English logo |
 | Title and logos | Done | A new English logo, drawn for this translation, on the title screen, in the opening and on the save screens |
