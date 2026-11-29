@@ -81,8 +81,7 @@ original, which:
 - has the fight balance one Japanese reviewer finds "more exhilarating and fun" for a
   single player.
 
-The PC-FX script differs from the PlayStation script in places, so it was translated
-from the PC-FX Japanese itself.
+The PC-FX script differs from the PlayStation script in places.
 
 That being said, the PlayStation version's opening movie is excellent, and that is why
 it was used here instead.
