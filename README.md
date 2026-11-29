@@ -182,6 +182,13 @@ Subtitles for voiced scenes
   with the voice. The holiday recaps, which run outside the script, have the same
   subtitles added to their program.
 
+- The narrator and the other voiced scenes had no Japanese text on screen. Their lines
+were translated and added as subtitles.
+- At the start of a new game the narrator used to begin over a black screen. The
+picture now fades in first, so the narration starts together with it.
+- On the campus map, the two vertical red name tags were replaced with one horizontal
+banner.
+
 ## Not translated
 
 - The small banner shown when you learn a move still reads 習得 ("learned").
