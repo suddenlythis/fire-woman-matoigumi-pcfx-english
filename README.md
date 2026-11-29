@@ -1,6 +1,6 @@
-# Fire Woman Matoigumi (PC-FX) English translation v1.0
+# Fire Woman: Matoigumi (PC-FX) English translation v1.0
 
-An unofficial fan translation patch for **Fire Woman Matoigumi** (ファイアーウーマン纏組).
+An unofficial fan translation patch for **Fire Woman: Matoigumi** (ファイアーウーマン纏組).
 It contains only the changes to the game's data track, not the game: you need your own
 disc image of **Fire Woman Matoigumi (Japan)**.
 
@@ -37,8 +37,9 @@ Details are in [What is in English](#what-is-in-english),
 
 ## About the game
 
-Fire Woman Matoigumi is a dating sim with fighting, for the NEC PC-FX. Its own
-box calls it "the definitive RPG-style romance-fighting simulation (lol)".
+Fire Woman: Matoigumi (ファイアーウーマン纏組) is a dating sim with fighting. Its
+own box calls it "the definitive RPG-style romance-fighting simulation",
+although it does end that description in a laugh.
 
 | | |
 |---|---|
@@ -220,6 +221,6 @@ Subtitles for voiced scenes
 
 ---
 
-This is an unofficial, non-commercial fan work. Fire Woman Matoigumi and everything in
+This is an unofficial, non-commercial fan work. Fire Woman: Matoigumi and everything in
 it belong to their owners. The patch contains no game data that can be used without an
 original disc image.
