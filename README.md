@@ -26,6 +26,11 @@ disc image of **Fire Woman Matoigumi (Japan)**.
 | Graphics with Japanese text | Done | Every graphic with Japanese text was redrawn in English: campus map, profiles, status pages, move plates, the fight display, menus and choice buttons, schedule boards, save and settings screens (the two exceptions are under [Not translated](#not-translated)) |
 | Tested on | Mednafen 1.32.1 | Not tested on other emulators or on real hardware |
 
+**Note:** The opening has been changed to the PlayStation version
+(because it's far superior for this one thing, and the names translated to English in the FMV),
+it was converted to the PC-FX's video format, and it ends with a new English logo based on the Japanese design.
+Everything else is the same for the PC-FX version as it was when it released.
+
 Details are in [What is in English](#what-is-in-english),
 [What was changed in the game](#what-was-changed-in-the-game),
 [Not translated](#not-translated) and [Known issues](#known-issues) below.
